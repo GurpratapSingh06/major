@@ -1,0 +1,70 @@
+{
+  "target_mode": "binary",
+  "train_records": [
+    "100",
+    "101",
+    "103",
+    "105",
+    "106",
+    "108",
+    "109",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119"
+  ],
+  "test_records": [
+    "102",
+    "104",
+    "107",
+    "121",
+    "122",
+    "123",
+    "124",
+    "200",
+    "201",
+    "202"
+  ],
+  "train_samples": 6324,
+  "test_samples": 3000,
+  "accuracy": 0.691,
+  "balanced_accuracy": 0.5324,
+  "precision": 0.5023,
+  "recall": 0.1164,
+  "f1_score": 0.189,
+  "confusion_matrix": [
+    [
+      1965,
+      107
+    ],
+    [
+      820,
+      108
+    ]
+  ],
+  "classes": [
+    "Normal",
+    "Arrhythmia"
+  ],
+  "feature_importances": {
+    "pre_rr": 0.2974,
+    "rr_diff": 0.2019,
+    "local_rr_ratio": 0.1736,
+    "std_dev": 0.0695,
+    "post_rr": 0.064,
+    "skewness": 0.0595,
+    "kurtosis": 0.0493,
+    "amp_min": 0.0291,
+    "peak_to_peak": 0.0217,
+    "energy": 0.0103,
+    "rms": 0.01,
+    "amp_max": 0.0071,
+    "zero_crossing_rate": 0.0065
+  },
+  "model_type": "StandardScaler + RandomForestClassifier (class_weight='balanced')"
+}
